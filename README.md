@@ -1,1 +1,1 @@
-# 7C-page
+# 7C-page.github.io
